@@ -153,10 +153,7 @@ function deleteBook() {
     if (!found) {
         alert("Book not found!");
     }
-}
-
-function addStudent() {
-    
+}   
 function addStudent() {
     let name = document.getElementById("studentName").value.trim();
     let id = document.getElementById("studentId").value.trim();
