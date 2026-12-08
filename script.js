@@ -209,3 +209,34 @@ function searchStudent() {
         result.textContent = "Student not found!";
     }
 }
+
+function deleteStudent() {
+    let id = document.getElementById("deleteStudentId").value.trim();
+
+    let students = document.getElementById("studentList").getElementsByTagName("li");
+
+    let result = document.getElementById("deleteStudentResult");
+
+    if (id === "") {
+        result.textContent = "Please enter Student ID!";
+        return;
+    }
+
+    let found = false;
+
+    for (let student of students) {
+        if (student.dataset.studentId === id) {
+            student.remove();
+            found = true;
+            break;
+        }
+    }
+
+    if (found) {
+        result.textContent = "Student deleted successfully! ✅";
+    } else {
+        result.textContent = "Student not found! ❌";
+    }
+
+    document.getElementById("deleteStudentId").value = "";
+}
