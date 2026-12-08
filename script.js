@@ -156,6 +156,64 @@ function deleteBook() {
 }
 
 function addStudent() {
+    
+function addStudent() {
+    let name = document.getElementById("studentName").value.trim();
+    let id = document.getElementById("studentId").value.trim();
+
+    if (name === "" || id === "") {
+        alert("Please enter student name and ID!");
+        return;
+    }
+
+    let studentList = document.getElementById("studentList");
+    let students = studentList.getElementsByTagName("li");
+
+    // Check duplicate ID
+    for (let student of students) {
+        if (student.dataset.studentId === id) {
+            alert("Student ID already exists!");
+            return;
+        }
+    }
+
+    let li = document.createElement("li");
+    li.dataset.studentId = id;
+    li.textContent = "Name: " + name + " | ID: " + id;
+
+    studentList.appendChild(li);
+
+    document.getElementById("studentName").value = "";
+    document.getElementById("studentId").value = "";
+
+    alert("Student added successfully!");
+}
+
+function searchStudent() {
+    let id = document.getElementById("searchStudent").value.trim();
+    let students = document.getElementById("studentList").getElementsByTagName("li");
+    let result = document.getElementById("studentResult");
+
+    if (id === "") {
+        result.textContent = "Please enter Student ID!";
+        return;
+    }
+
+    let found = false;
+
+    for (let student of students) {
+        if (student.dataset.studentId === id) {
+            result.textContent = "Student Found: " + student.textContent;
+            found = true;
+            break;
+        }
+    }
+
+    if (!found) {
+        result.textContent = "Student not found!";
+    }
+}
+
     let name = document.getElementById("studentName").value;
     let id = document.getElementById("studentId").value;
 
