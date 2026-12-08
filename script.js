@@ -185,7 +185,6 @@ function addStudent() {
 
     alert("Student added successfully!");
 }
-
 function searchStudent() {
     let id = document.getElementById("searchStudent").value.trim();
     let students = document.getElementById("studentList").getElementsByTagName("li");
@@ -208,67 +207,5 @@ function searchStudent() {
 
     if (!found) {
         result.textContent = "Student not found!";
-    }
-}
-
-    let name = document.getElementById("studentName").value;
-    let id = document.getElementById("studentId").value;
-
-    if (name === "" || id === "") {
-        alert("Please enter student name and ID!");
-        return;
-    }
-
-    let studentList = document.getElementById("studentList");
-
-    let li = document.createElement("li");
-    li.textContent = "Name: " + name + " | ID: " + id;
-
-    studentList.appendChild(li);
-
-    document.getElementById("studentName").value = "";
-    document.getElementById("studentId").value = "";
-
-    alert("Student added successfully!");
-}
-
-function searchStudent() {
-    let id = document.getElementById("searchStudent").value;
-    let students = document.getElementById("studentList").getElementsByTagName("li");
-    let result = document.getElementById("studentResult");
-
-    let found = false;
-
-    for (let student of students) {
-        if (student.textContent.includes("ID: " + id)) {
-            result.innerHTML = "Student Found: " + student.textContent;
-            found = true;
-            break;
-        }
-    }
-
-    if (!found) {
-        result.innerHTML = "Student not found!";
-    }
-}
-
-function deleteStudent() {
-    let id = document.getElementById("deleteStudentId").value;
-    let students = document.getElementById("studentList").getElementsByTagName("li");
-    let result = document.getElementById("deleteStudentResult");
-
-    let found = false;
-
-    for (let student of students) {
-        if (student.textContent.includes("ID: " + id)) {
-            student.remove();
-            result.innerHTML = "Student deleted successfully!";
-            found = true;
-            break;
-        }
-    }
-
-    if (!found) {
-        result.innerHTML = "Student not found!";
     }
 }
