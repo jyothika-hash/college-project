@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>Campus Project 💜</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#student">Student</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeBtn">🌙</button>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div>
+            <h1>Build. Learn.<br>Innovate.</h1>
+
+            <p>
+                Welcome to our College Project Website.
+                Explore creative ideas and student innovations.
+            </p>
+
+            <a href="#projects" class="btn">
+                Explore Projects
+            </a>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2>About Us</h2>
+
+        <p>
+            Our website is a platform for students to
+            showcase their college projects, technical
+            skills and innovative ideas.
+        </p>
+    </section>
+
+<section id="student" class="section">
+    <h2>Student Information</h2>
+
+    <div class="project-card">
+        <h3>About the Student</h3>
+        <p><b>Name:</b> manjunath</p>
+        <p><b>Course:</b> Diploma in Computer Engineering</p>
+        <p><b>Department:</b> Computer Engineering</p>
+        <p><b>College:</b> gates institution of technology</p>
+    </div>
+</section>
+
+<!-- Library Management System -->
+
+<section id="library" class="section">
+
+    <h2>My College Project</h2>
+
+    <div class="project-card">
+
+        <h3>📚 Library Management System</h3>
+
+        <p>
+            Library Management System is a web-based
+            application designed to manage library books,
+            student records and book borrowing activities.
+        </p>
+
+        <h3>Project Features</h3>
+
+        <p>✔ Add and manage books</p>
+        <p>✔ Search available books</p>
+        <p>✔ Manage student details</p>
+        <p>✔ Issue and return books</p>
+        <p>✔ Maintain library records</p>
+
+<h3>🔍 Search Library Books</h3>
+
+<input
+    type="text"
+    id="bookSearch"
+    placeholder="Enter book name"
+>
+
+<button onclick="searchBook()" class="btn">
+    Search Book
+</button>
+
+<p id="bookResult"></p>
+
+        <h3>Technologies Used</h3>
+
+        <p>HTML, CSS and JavaScript</p>
+
+        <p><b>Project Status:</b> In Progress 🚀</p>
+
+    </div>
+
+</section>
+    <section id="projects" class="section">
+        <h2>Our Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h3>💻 Computer Science</h3>
+                <p>Programming and software projects.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>🤖 Artificial Intelligence</h3>
+                <p>AI and machine learning projects.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>🌐 Web Development</h3>
+                <p>Website design and development.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>📱 Mobile Applications</h3>
+                <p>Android and mobile application projects.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+            <input type="text" id="name"
+                placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                placeholder="Your Email" required>
+
+            <textarea id="message"
+                placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+        </form>
+
+        <p id="response"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Campus Project | Made with 💜</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+<h3>🔍 Search Library Books</h3>
+
+<input
+    type="text"
+    id="bookSearch"
+    <hr>
+
+<h3>📚 Add New Book</h3>
+
+<input type="text" id="newBook" placeholder="Enter new book name">
+
+<button onclick="addBook()" class="btn">
+    Add Book
+</button>
+
+<ul id="bookList"></ul>
+<button onclick="searchBook()" class="btn">
+    Search Book
+</button>
+
+<p id="bookResult"></p>
+
+<button onclick="deleteBook()" class="btn">
+    🗑️ Delete Book
+</button>
+
+
+<hr>
+
+<h2>🎓 Student Management System</h2>
+
+<h3>Add New Student</h3>
+
+<input type="text" id="studentName" placeholder="Enter Student Name">
+
+<input type="text" id="studentId" placeholder="Enter Student ID">
+
+<button onclick="addStudent()" class="btn">
+    Add Student
+</button>
+
+<ul id="studentList"></ul>
+
+<h3>Search Student</h3>
+
+<input type="text" id="searchStudent"
+placeholder="Enter Student ID">
+
+<button onclick="searchStudent()" class="btn">
+    Search Student
+</button>
+
+<p id="studentResult"></p>
+
+<h3>Delete Student</h3>
+
+<input type="text" id="deleteStudentId"
+placeholder="Enter Student ID">
+
+<button onclick="deleteStudent()" class="btn">
+    🗑️ Delete Student
+</button>
+
+<p id="deleteStudentResult"></p>
